@@ -1,0 +1,4 @@
+COLUMN TABLE "INC_T_INCDT" (
+    "ID" Integer,
+    "Name" SMALLINT
+)
